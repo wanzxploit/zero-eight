@@ -114,7 +114,11 @@ chmod +x install-termux.sh && ./install-termux.sh
 Launch the tool:
 
 ```bash
-python3 zero_eight.py
+# On Linux
+python3 main.py
+
+# On Termux
+python main.py
 ```
 
 You'll be prompted to enter a phone number:
