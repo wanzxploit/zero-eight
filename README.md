@@ -13,7 +13,7 @@
 
 **OSINT Phone Number Area & Provider Locator**
 
-![Zero Eight Banner Preview](banner.gif)
+![Zero Eight Banner Preview](banner.png)
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20Termux-black?logo=linux)](#)
@@ -108,6 +108,10 @@ chmod +x install-termux.sh && ./install-termux.sh
 ```
 
 ---
+
+## Preview
+
+![Banner](banner.gif)
 
 ## Usage
 
